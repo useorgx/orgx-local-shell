@@ -9,6 +9,12 @@ updates:
   schedule:
     interval: weekly
   groups:
+    # Vite 8 and plugin-react 6 require one another. Keep npm ci strict.
+    vite-toolchain:
+      applies-to: version-updates
+      patterns:
+      - 'vite'
+      - '@vitejs/plugin-react'
     security-updates:
       applies-to: security-updates
       patterns:
