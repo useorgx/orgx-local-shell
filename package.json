@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@tauri-apps/api": "^2.0.0",
-    "@tauri-apps/plugin-shell": "^2.0.0",
+    "@tauri-apps/plugin-shell": "^2.6.0",
     "@useorgx/orgx-ui-kit": "github:useorgx/orgx-ui-kit",
     "@useorgx/orgx-data": "github:useorgx/orgx-data",
     "react": "^19.0.0",
